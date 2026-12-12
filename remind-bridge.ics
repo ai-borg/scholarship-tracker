@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bridge-20270801@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270801T080000Z
+DTEND:20270801T083000Z
+SUMMARY:Bridge Scholarship: window opens 1 Aug
+DESCRIPTION:The 2026 round ran 1 Aug to 12 Sep.\nhttps://thebridgescholarsh
+ ips.com
+URL:https://thebridgescholarships.com
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bridge Scholarship: window opens 1 Aug
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nwag-20270315@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270315T080000Z
+DTEND:20270315T083000Z
+SUMMARY:NWAG female undergrad scholarship: check for the new form
+DESCRIPTION:Form usually out in March. The 2026 round closed 31 May.\nhttps
+ ://nwag.org/nigeria-scholarship
+URL:https://nwag.org/nigeria-scholarship
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NWAG female undergrad scholarship: check for the new form
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

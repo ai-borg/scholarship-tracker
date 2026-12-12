@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:renaissance-20270420@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270420T080000Z
+DTEND:20270420T083000Z
+SUMMARY:NNPC-Renaissance JV scholarship: window usually opens end of April
+DESCRIPTION:The 2026 round ran 30 Apr to 31 May.\nhttps://renaissanceafrica
+ .com/sustainability/education
+URL:https://renaissanceafrica.com/sustainability/education
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NNPC-Renaissance JV scholarship: window usually opens end of Ap
+ ril
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nelfund-20261214@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20261214T080000Z
+DTEND:20261214T083000Z
+SUMMARY:Finish NELFUND loan application (portal closes 31 Dec)
+DESCRIPTION:Portal closes 31 Dec 2026\nhttps://portal.nelf.gov.ng
+URL:https://portal.nelf.gov.ng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finish NELFUND loan application (portal closes 31 Dec)
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:agbami-20261214@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20261214T080000Z
+DTEND:20261214T083000Z
+SUMMARY:Check Scholastica for the Agbami scholarship
+DESCRIPTION:Next round not announced yet. The last one closed 17 Jan 2026.\
+ nhttps://candidate.scholastica.ng
+URL:https://candidate.scholastica.ng
+RRULE:FREQ=WEEKLY;INTERVAL=2;UNTIL=20270630T225959Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Check Scholastica for the Agbami scholarship
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esselb-20261214@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20261214T080000Z
+DTEND:20261214T083000Z
+SUMMARY:Check the Enugu State (ESSELB) scholarship portal
+DESCRIPTION:Last round ran only two weeks\, 14 to 28 Nov 2025. The 2026 rou
+ nd hasn't been announced.\nhttps://apply.esselb.en.gov.ng
+URL:https://apply.esselb.en.gov.ng
+RRULE:FREQ=WEEKLY;INTERVAL=2;UNTIL=20270228T225959Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Check the Enugu State (ESSELB) scholarship portal
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seplat-20270201@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270201T080000Z
+DTEND:20270201T083000Z
+SUMMARY:NNPC/Seplat JV scholarship: window usually opens late Feb
+DESCRIPTION:Usually late February. The 2026 round ran 23 Feb to 13 Mar.\nht
+ tps://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-under
+ graduate-scholarship/
+URL:https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-
+ undergraduate-scholarship/
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NNPC/Seplat JV scholarship: window usually opens late Feb
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nwag-20270315@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270315T080000Z
+DTEND:20270315T083000Z
+SUMMARY:NWAG female undergrad scholarship: check for the new form
+DESCRIPTION:Form usually out in March. The 2026 round closed 31 May.\nhttps
+ ://nwag.org/nigeria-scholarship
+URL:https://nwag.org/nigeria-scholarship
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NWAG female undergrad scholarship: check for the new form
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fsb-20270401@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270401T080000Z
+DTEND:20270401T083000Z
+SUMMARY:Federal Govt (FSB) Nigerian Scholarship Award: check for call
+DESCRIPTION:The 2025 round closed 29 May 2025.\nhttps://education.gov.ng/fe
+ deral-scholarships/
+URL:https://education.gov.ng/federal-scholarships/
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal Govt (FSB) Nigerian Scholarship Award: check for call
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ucef-20270415@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270415T080000Z
+DTEND:20270415T083000Z
+SUMMARY:UCEF scholarship (South-East/South-South): check for call
+DESCRIPTION:The 2026 round closed 31 May.\nhttps://www.ucefs.org
+URL:https://www.ucefs.org
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCEF scholarship (South-East/South-South): check for call
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:renaissance-20270420@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270420T080000Z
+DTEND:20270420T083000Z
+SUMMARY:NNPC-Renaissance JV scholarship: window usually opens end of April
+DESCRIPTION:The 2026 round ran 30 Apr to 31 May.\nhttps://renaissanceafrica
+ .com/sustainability/education
+URL:https://renaissanceafrica.com/sustainability/education
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NNPC-Renaissance JV scholarship: window usually opens end of Ap
+ ril
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chevron-20270601@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270601T080000Z
+DTEND:20270601T083000Z
+SUMMARY:NNPC/Chevron JV scholarship: check Scholastica (skip if you applied
+  for Agbami)
+DESCRIPTION:The 2026 round closed 30 Jun.\nhttps://candidate.scholastica.ng
+ /schemes/2026CNLawards
+URL:https://candidate.scholastica.ng/schemes/2026CNLawards
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NNPC/Chevron JV scholarship: check Scholastica (skip if you app
+ lied for Agbami)
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bridge-20270801@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270801T080000Z
+DTEND:20270801T083000Z
+SUMMARY:Bridge Scholarship: window opens 1 Aug
+DESCRIPTION:The 2026 round ran 1 Aug to 12 Sep.\nhttps://thebridgescholarsh
+ ips.com
+URL:https://thebridgescholarships.com
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bridge Scholarship: window opens 1 Aug
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mtn-20280415@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20280415T080000Z
+DTEND:20280415T083000Z
+SUMMARY:MTN Foundation medical scholarship: apply if you're in 400L
+DESCRIPTION:Opens around April each year. You qualify from 400L.\nhttps://w
+ ww.mtn.ng/scholarships/
+URL:https://www.mtn.ng/scholarships/
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MTN Foundation medical scholarship: apply if you're in 400L
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

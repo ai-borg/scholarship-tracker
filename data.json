@@ -1,0 +1,273 @@
+{
+  "updated": "2026-12-12",
+  "title": "Scholarships for a 200L MBBS student at ESUT",
+  "intro": "Every scheme a 200-level medical student at ESUT can use, what to prepare, and a reminder button for each one. Updated every 3 days.",
+  "scholarships": [
+    {
+      "id": "nelfund",
+      "name": "NELFUND student loan",
+      "status": "open",
+      "deadline": "2026-12-31",
+      "when": "Portal closes 31 Dec 2026",
+      "fit": "Interest-free government loan, not a scholarship. ESUT is on the scheme, and about 2,800 ESUT students had applied by mid-2026.",
+      "who": [
+        "Any student at a participating Nigerian institution. ESUT is one.",
+        "You need your NIN, BVN, JAMB registration number, matric number, and a bank account in your own name linked to your BVN."
+      ],
+      "worth": "Approved school fees, paid straight to ESUT. You can also ask for an upkeep allowance of N20,000 a month.",
+      "prep": [
+        "Check that your name is spelled exactly the same on your NIN, BVN, JAMB and school records. Fix any mismatch at the bank or NIMC first.",
+        "Have your JAMB registration number and matric number ready.",
+        "Open the portal, tap Get Started, register and apply. It takes 15 to 30 minutes.",
+        "Screenshot every status update. ESUT students have reported payout delays, so keep proof."
+      ],
+      "caution": "It's a loan. Repayment starts two years after NYSC. It's voluntary, so take it only if fees are a real strain.",
+      "link": "https://portal.nelf.gov.ng",
+      "linkLabel": "Open the NELFUND portal",
+      "remind": { "title": "Finish NELFUND loan application (portal closes 31 Dec)", "date": "2026-12-14", "rrule": null }
+    },
+    {
+      "id": "agbami",
+      "name": "Agbami Medical & Engineering Professionals Scholarship",
+      "status": "watch",
+      "when": "Next round not announced yet. The last one closed 17 Jan 2026.",
+      "fit": "The best fit for you. It takes 200L students only, it names Medicine & Surgery, and medical awardees have received N200,000 a year.",
+      "who": [
+        "Full-time 200L student in Medicine & Surgery, Dentistry, Pharmacy or Engineering.",
+        "Recent rounds asked for a CGPA of about 3.5 out of 5.",
+        "Once you're promoted to 300L you can't apply, so this is a one-session chance."
+      ],
+      "worth": "N200,000 a year for medical students, renewed while your grades hold.",
+      "prep": [
+        "Scan these now: passport photo on a white background (taken in the last 3 months), school ID, admission letter, O'level result, JAMB result, and your LGA letter of identification.",
+        "Create your account on Scholastica, the portal it runs on, so you're ready the day it opens.",
+        "When the advert appears, apply in the first week. Don't wait for the deadline.",
+        "Shortlisted applicants sit a test. Practise verbal and numerical reasoning questions.",
+        "If you apply for Agbami, you can't apply for the NNPC/Chevron JV scholarship that year."
+      ],
+      "link": "https://candidate.scholastica.ng",
+      "linkLabel": "Open Scholastica",
+      "remind": { "title": "Check Scholastica for the Agbami scholarship", "date": "2026-12-14", "rrule": "FREQ=WEEKLY;INTERVAL=2;UNTIL=20270630T225959Z", "repeatText": "Every 2 weeks until June" }
+    },
+    {
+      "id": "esselb",
+      "name": "Enugu State scholarship (ESSELB)",
+      "status": "watch",
+      "when": "Last round ran only two weeks, 14 to 28 Nov 2025. The 2026 round hasn't been announced.",
+      "fit": "Only for Enugu State indigenes. If you're from another state, ask your own state's scholarship board when its next award opens.",
+      "who": [
+        "Confirmed Enugu State indigene, in 100L or 200L last round.",
+        "Minimum CGPA of 3.0."
+      ],
+      "worth": "Full tuition. Last round had 500 undergraduate places.",
+      "prep": [
+        "Get your LGA certificate of origin and an attestation letter from your traditional ruler now. These take the longest.",
+        "When the round opens, buy an application voucher at 28 Okpara Avenue (Old CCB Building), Enugu.",
+        "Merge all your documents into one small PDF. Last round capped it at 1 to 2 MB.",
+        "Apply on the portal in the first days of the window."
+      ],
+      "link": "https://apply.esselb.en.gov.ng",
+      "linkLabel": "Open the ESSELB portal",
+      "remind": { "title": "Check the Enugu State (ESSELB) scholarship portal", "date": "2026-12-14", "rrule": "FREQ=WEEKLY;INTERVAL=2;UNTIL=20270228T225959Z", "repeatText": "Every 2 weeks until February" }
+    },
+    {
+      "id": "seplat",
+      "name": "NNPC/Seplat JV National Undergraduate Scholarship",
+      "status": "upcoming",
+      "expect": "2027-02",
+      "when": "Usually late February. The 2026 round ran 23 Feb to 13 Mar.",
+      "fit": "Medicine is on the course list. The bar is a high CGPA.",
+      "who": [
+        "200L or above at a federal or state university.",
+        "CGPA of 3.5 or more.",
+        "5 O'level credits including English and Maths, in one sitting."
+      ],
+      "worth": "A yearly grant until you finish your degree.",
+      "prep": [
+        "Get a CGPA statement signed by your faculty officer before February.",
+        "Check that your O'level credits came from one sitting.",
+        "Apply in the first week. The window is only about three weeks.",
+        "Use a personal email you check daily. Only shortlisted applicants hear back."
+      ],
+      "link": "https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/",
+      "linkLabel": "Read the Seplat announcement",
+      "remind": { "title": "NNPC/Seplat JV scholarship: window usually opens late Feb", "date": "2027-02-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Feb" }
+    },
+    {
+      "id": "nwag",
+      "name": "NWAG scholarship for female undergraduates",
+      "status": "upcoming",
+      "expect": "2027-03",
+      "when": "Form usually out in March. The 2026 round closed 31 May.",
+      "fit": "Women only, with three awards per state of origin, so you only compete with applicants from your own state.",
+      "who": [
+        "Female undergraduate at a Nigerian university.",
+        "Not in final year."
+      ],
+      "worth": "A one-off award of $100 to $300. There were 111 awards in 2026.",
+      "prep": [
+        "Download the form from the NWAG site when it opens.",
+        "Write the essay on that year's topic. The 2026 topic covered renewable energy, jobs and economic growth.",
+        "Email the form and documents. Put your state of origin and full name in the subject line."
+      ],
+      "link": "https://nwag.org/nigeria-scholarship",
+      "linkLabel": "Open the NWAG page",
+      "remind": { "title": "NWAG female undergrad scholarship: check for the new form", "date": "2027-03-15", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 15 Mar" }
+    },
+    {
+      "id": "fsb",
+      "name": "Federal Government (FSB) Nigerian Scholarship Award",
+      "status": "upcoming",
+      "expect": "2027-04",
+      "when": "The 2025 round closed 29 May 2025.",
+      "fit": "Pays well, but needs a very high CGPA.",
+      "who": [
+        "Second year or above at a federal or state university.",
+        "CGPA of 4.0 or more."
+      ],
+      "worth": "N250,000 a year to undergraduates in 2025.",
+      "prep": [
+        "Keep your CGPA at 4.0 or above. Below that you can't apply.",
+        "Prepare your CGPA statement and school ID.",
+        "You can't hold an FSB award alongside another award, so decide before you accept."
+      ],
+      "link": "https://education.gov.ng/federal-scholarships/",
+      "linkLabel": "Read the FSB page",
+      "remind": { "title": "Federal Govt (FSB) Nigerian Scholarship Award: check for call", "date": "2027-04-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Apr" }
+    },
+    {
+      "id": "ucef",
+      "name": "UCEF scholarship (South-East and South-South)",
+      "status": "upcoming",
+      "expect": "2027-04",
+      "when": "The 2026 round closed 31 May.",
+      "fit": "For Christian students with real financial need. ESUT counts as an eligible university.",
+      "who": [
+        "Committed Christian with genuine financial need.",
+        "At a federal or state university in the South-East or South-South."
+      ],
+      "worth": "Full tuition and accommodation.",
+      "prep": [
+        "Read the document list the day the form opens. It changes between rounds.",
+        "Write an honest, specific statement about your financial situation.",
+        "Apply early in the window."
+      ],
+      "link": "https://www.ucefs.org",
+      "linkLabel": "Open the UCEF site",
+      "remind": { "title": "UCEF scholarship (South-East/South-South): check for call", "date": "2027-04-15", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 15 Apr" }
+    },
+    {
+      "id": "renaissance",
+      "name": "NNPC-Renaissance JV University Scholarship",
+      "status": "upcoming",
+      "expect": "2027-04",
+      "when": "The 2026 round ran 30 Apr to 31 May.",
+      "fit": "Open to students from every state through its national merit category. Check your admission session first.",
+      "who": [
+        "200L, admitted in the session the advert names. The 2026 round wanted 2024/25 admits.",
+        "You can't already hold an oil and gas scholarship."
+      ],
+      "worth": "A yearly award. The amount isn't published.",
+      "prep": [
+        "Find the admission session on your admission letter and compare it with the advert.",
+        "Keep your scanned documents ready (see the kit below).",
+        "Apply in May if the session matches."
+      ],
+      "link": "https://renaissanceafrica.com/sustainability/education",
+      "linkLabel": "Read the Renaissance page",
+      "remind": { "title": "NNPC-Renaissance JV scholarship: window usually opens end of April", "date": "2027-04-20", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 20 Apr" }
+    },
+    {
+      "id": "chevron",
+      "name": "NNPC/Chevron JV National University Scholarship",
+      "status": "upcoming",
+      "expect": "2027-06",
+      "when": "The 2026 round closed 30 Jun.",
+      "fit": "Skip it if you applied for Agbami. You can't do both in the same year.",
+      "who": [
+        "200L, admitted in the session the advert names. The 2026 round wanted 2024/25 admits.",
+        "Shortlisted applicants sit a CBT."
+      ],
+      "worth": "A yearly award.",
+      "prep": [
+        "Check your admission session against the advert.",
+        "Practise verbal and numerical reasoning for the CBT.",
+        "Apply through Scholastica only. Chevron doesn't accept open applications."
+      ],
+      "link": "https://candidate.scholastica.ng/schemes/2026CNLawards",
+      "linkLabel": "See last year's round on Scholastica",
+      "remind": { "title": "NNPC/Chevron JV scholarship: check Scholastica (skip if you applied for Agbami)", "date": "2027-06-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Jun" }
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge Scholarship",
+      "status": "upcoming",
+      "expect": "2027-08",
+      "when": "The 2026 round ran 1 Aug to 12 Sep.",
+      "fit": "For strong students who can't afford school. It's fully funded and includes mentorship.",
+      "who": [
+        "At a public university in Nigeria.",
+        "Genuine financial need.",
+        "CGPA of 3.5 out of 5 or more."
+      ],
+      "worth": "Fully funded, plus mentorship and support moving into a career after graduation.",
+      "prep": [
+        "Write a CV and a personal statement about your situation and goals.",
+        "Get a valid ID (NIN or voter's card) and your admission letter.",
+        "Merge everything into one PDF and submit it through their online form."
+      ],
+      "link": "https://thebridgescholarships.com",
+      "linkLabel": "Open the Bridge site",
+      "remind": { "title": "Bridge Scholarship: window opens 1 Aug", "date": "2027-08-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Aug" }
+    },
+    {
+      "id": "mtn",
+      "name": "MTN Foundation Science & Technology Scholarship (medical)",
+      "status": "later",
+      "expect": "2028-04",
+      "when": "Opens around April each year. You qualify from 400L.",
+      "fit": "Not yet. It takes medical students at 400L only.",
+      "who": [
+        "400L medical student at a public university."
+      ],
+      "worth": "N300,000 a year. There were 100 places for medical students in 2026.",
+      "prep": [
+        "Keep your grades up through 300L.",
+        "Apply in the April after you reach 400L."
+      ],
+      "link": "https://www.mtn.ng/scholarships/",
+      "linkLabel": "Open the MTN scholarship page",
+      "remind": { "title": "MTN Foundation medical scholarship: apply if you're in 400L", "date": "2028-04-15", "rrule": "FREQ=YEARLY", "repeatText": "Every year from Apr 2028" }
+    }
+  ],
+  "closed": [
+    { "name": "NNPC/TotalEnergies National Merit Scholarship (NMSS)", "note": "Closed 7 Dec 2026. It's for 100L and 200L only, so it matters again only if the next round opens while you're still in 200L." }
+  ],
+  "skip": [
+    { "name": "NLNG Undergraduate Scholarship", "note": "First-year students only." },
+    { "name": "WAAW Foundation", "note": "Excludes medical and nursing students." },
+    { "name": "Female Scholars Foundation", "note": "For new admits aged 20 or under with a 2026 JAMB score of 240 or more." }
+  ],
+  "kit": [
+    "Passport photo on a white background, taken in the last 3 months",
+    "School ID card and admission letter (the letter shows your admission session)",
+    "O'level result and JAMB result slip",
+    "Latest result or transcript showing your CGPA, signed by your HOD or faculty officer",
+    "LGA letter of identification and birth certificate",
+    "NIN slip, BVN, and a bank account in your own name",
+    "A 400-word personal statement covering why medicine, your money situation and any leadership or service",
+    "Two referees: a lecturer, plus a pastor or community leader"
+  ],
+  "sources": [
+    ["NELFUND portal", "https://portal.nelf.gov.ng"],
+    ["ESUT NELFUND uptake (Gazette NGR)", "https://gazettengr.com/?p=488993"],
+    ["Agbami 2026 round (Mediang)", "https://www.mediangr.com.ng/education/scholarship/undergraduate/agbami-scholarship/18874/"],
+    ["Enugu ESSELB 2025 round (Guardian)", "https://guardian.ng/?p=2721006"],
+    ["NNPC/Seplat JV (Seplat Energy)", "https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/"],
+    ["NNPC-Renaissance JV (Renaissance)", "https://renaissanceafrica.com/sustainability/education"],
+    ["FSB awards (Federal Ministry of Education)", "https://education.gov.ng/federal-scholarships/"],
+    ["NNPC/TotalEnergies NMSS 2026/27 (ScholarshipTab)", "https://www.scholarshiptab.com/scholarships/nnpc-limited-totalenergies-national-merit-scholarship-scheme-nmss-2026-2027"],
+    ["Bridge Scholarship 2026 (Opportunity Inside)", "https://opportunityinside.com/scholarships/bridge-scholarship-program-nigeria-2026.html"],
+    ["NWAG 2026 (MySchoolGist)", "https://myschoolgist.com/news/nwag-2026-scholarship-awards-nigeria/"]
+  ]
+}

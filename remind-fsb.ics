@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fsb-20270401@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270401T080000Z
+DTEND:20270401T083000Z
+SUMMARY:Federal Govt (FSB) Nigerian Scholarship Award: check for call
+DESCRIPTION:The 2025 round closed 29 May 2025.\nhttps://education.gov.ng/fe
+ deral-scholarships/
+URL:https://education.gov.ng/federal-scholarships/
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Federal Govt (FSB) Nigerian Scholarship Award: check for call
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

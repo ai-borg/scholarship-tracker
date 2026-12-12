@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scholarships for a 200L MBBS student at ESUT</title>
+<meta name="claude:search" content="A one-page scholarship tracker for a medical student: what is open now with a countdown, what could open soon, and what reopens later in the year. Each scholarship has the official link, eligibility, preparation steps and a button that saves a calendar reminder. It looks like a clean mobile checklist with colour-coded status bars.">
+<meta name="description" content="Every scheme a 200-level medical student at ESUT can use, what to prepare, and a reminder button for each one. Updated every 3 days.">
+<meta name="theme-color" content="#13303A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#13303A; --paper:#F4F6F3; --card:#FFFFFF; --line:#D5DDD8; --muted:#4F6168;
+  --open:#1D7A4C; --watch:#A35F00; --later:#66777D; --urgent:#B42318;
+  --radius-lg:14px; --radius-sm:8px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:17px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ink);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--open);outline-offset:3px;border-radius:4px}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+header.top{background:var(--ink);color:#fff;padding:36px 0 30px}
+header.top h1{font-size:30px;line-height:1.15;margin:0 0 12px;letter-spacing:-.01em;max-width:18ch}
+header.top p{margin:0;color:#D6E3E2;max-width:56ch}
+header.top .updated{margin-top:14px;font-size:15px;color:#A9C2C1}
+main section{padding:30px 0 6px}
+h2{font-size:22px;line-height:1.25;margin:0 0 4px}
+.section-lead{margin:0 0 16px;color:var(--muted)}
+.item{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c,var(--later));
+  border-radius:var(--radius-lg);padding:18px 18px 14px;margin:0 0 14px}
+.s-open{--c:var(--open)} .s-watch{--c:var(--watch)} .s-upcoming{--c:var(--ink)} .s-later{--c:var(--later)}
+.urgent{--c:var(--urgent)}
+.item h3{font-size:19px;line-height:1.3;margin:0 0 4px}
+.when{margin:0 0 8px;font-weight:700;color:var(--c)}
+.s-upcoming .when{color:var(--muted)}
+.fit{margin:0 0 14px}
+.countdown{margin:0 0 6px;color:var(--c);line-height:1}
+.countdown .num{font-size:64px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.countdown .unit{font-size:20px;font-weight:700}
+.s-open{padding-top:22px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;
+  border-radius:var(--radius-sm);font-weight:700;text-decoration:none;font-size:16px;flex:1 1 auto}
+.btn-go{background:var(--ink);color:#fff}
+.btn-remind{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn:active{transform:translateY(1px)}
+.remind-note{margin:8px 0 0;font-size:14px;color:var(--muted)}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:700;padding:6px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+details[open] summary::before{content:"\2212"}
+.details-body h4{font-size:16px;margin:14px 0 4px}
+.details-body ul,.details-body ol{margin:0;padding-left:22px}
+.details-body li{margin:3px 0}
+.caution{background:#FFF4E5;border-radius:var(--radius-sm);padding:10px 12px;margin:14px 0 0}
+.alt-cal{font-size:14px;color:var(--muted);margin:14px 0 4px}
+.android-tip,.ios-all{display:none;font-size:15px;background:#E8F1EC;border-radius:var(--radius-sm);padding:10px 12px;margin:0 0 16px}
+.is-android .android-tip,.is-ios .ios-all{display:block}
+/* timeline of upcoming windows */
+.timeline{list-style:none;margin:0;padding:0}
+.month{display:grid;grid-template-columns:52px 1fr;gap:12px;position:relative}
+.month::before{content:"";position:absolute;left:25px;top:44px;bottom:0;width:2px;background:var(--line)}
+.month:last-child::before{display:none}
+.month .label{text-align:center;padding-top:14px;line-height:1.1}
+.month .label .m{display:block;font-weight:700;font-size:18px}
+.month .label .y{display:block;font-size:13px;color:var(--muted)}
+.row{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 0 16px;margin:0}
+.month > div > .row:last-child{border-bottom:0}
+.row h3{font-size:18px}
+.row .actions .btn{flex:0 1 auto;min-height:44px;padding:8px 14px;font-size:15px}
+.month{padding-bottom:6px}
+.month .label{padding-top:16px}
+.plain{list-style:none;margin:0;padding:0}
+.plain li{padding:12px 0;border-bottom:1px solid var(--line)}
+.plain li:last-child{border-bottom:0}
+.plain strong{display:block}
+.kit{list-style:none;margin:0;padding:0}
+.kit li{border-bottom:1px solid var(--line)}
+.kit label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;cursor:pointer}
+.kit input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--open);flex:none}
+.kit input:checked + span{color:var(--muted);text-decoration:line-through}
+.kit-count{font-weight:700;color:var(--open)}
+.rules li{margin:6px 0}
+footer{padding:28px 0 48px;color:var(--muted);font-size:15px}
+footer h2{font-size:17px;color:var(--ink)}
+footer ul{padding-left:20px}
+@media (min-width:700px){header.top h1{font-size:38px} .btn{flex:0 0 auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Scholarships for a 200L MBBS student at ESUT</h1>
+    <p>Every scheme a 200-level medical student at ESUT can use, what to prepare, and a reminder button for each one. Updated every 3 days.</p>
+    <p class="updated">Last updated 12 December 2026. Checked again every 3 days.</p>
+  </div>
+</header>
+<main class="wrap">
+  <p class="android-tip" style="margin-top:20px">On Android, <strong>Remind me</strong> opens Google Calendar with the event filled in, so just tap Save. If the Calendar app opens without the event, press and hold <strong>Remind me</strong>, choose Open in new tab, then tap Save.</p>
+  <p class="ios-all" style="margin-top:20px">On iPhone, <strong>Remind me</strong> opens Add to Calendar. To save every reminder in one go, tap <a href="remind-all.ics">Add all reminders</a>.</p>
+
+  <section id="now" aria-labelledby="h-now">
+    <h2 id="h-now">Open now</h2>
+    <p class="section-lead">Apply for these before they close.</p>
+    
+    <article class="item s-open" id="nelfund" data-deadline="2026-12-31">
+      <p class="countdown"><span class="num">19</span> <span class="unit">days left</span></p>
+      <h3>NELFUND student loan</h3>
+      <p class="when">Portal closes 31 Dec 2026</p>
+      <p class="fit">Interest-free government loan, not a scholarship. ESUT is on the scheme, and about 2,800 ESUT students had applied by mid-2026.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://portal.nelf.gov.ng" target="_blank" rel="noopener">Open the NELFUND portal</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Finish%20NELFUND%20loan%20application%20(portal%20closes%2031%20Dec)&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=NELFUND%20student%20loan%0APortal%20closes%2031%20Dec%202026%0Ahttps%3A%2F%2Fportal.nelf.gov.ng" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Finish%20NELFUND%20loan%20application%20(portal%20closes%2031%20Dec)&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=NELFUND%20student%20loan%0APortal%20closes%2031%20Dec%202026%0Ahttps%3A%2F%2Fportal.nelf.gov.ng" data-ics="remind-nelfund.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Mon 14 Dec 2026, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>Any student at a participating Nigerian institution. ESUT is one.</li><li>You need your NIN, BVN, JAMB registration number, matric number, and a bank account in your own name linked to your BVN.</li></ul>
+          <h4>What you get</h4>
+          <p>Approved school fees, paid straight to ESUT. You can also ask for an upkeep allowance of N20,000 a month.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Check that your name is spelled exactly the same on your NIN, BVN, JAMB and school records. Fix any mismatch at the bank or NIMC first.</li><li>Have your JAMB registration number and matric number ready.</li><li>Open the portal, tap Get Started, register and apply. It takes 15 to 30 minutes.</li><li>Screenshot every status update. ESUT students have reported payout delays, so keep proof.</li></ol>
+          <p class="caution">It's a loan. Repayment starts two years after NYSC. It's voluntary, so take it only if fees are a real strain.</p>
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Finish%20NELFUND%20loan%20application%20(portal%20closes%2031%20Dec)&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=NELFUND%20student%20loan%0APortal%20closes%2031%20Dec%202026%0Ahttps%3A%2F%2Fportal.nelf.gov.ng" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-nelfund.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article>
+  </section>
+
+  <section id="watch" aria-labelledby="h-watch">
+    <h2 id="h-watch">Could open any week</h2>
+    <p class="section-lead">These have no fixed date. Set the reminder and get your documents ready now.</p>
+    
+    <article class="item s-watch" id="agbami">
+      <h3>Agbami Medical &amp; Engineering Professionals Scholarship</h3>
+      <p class="when">Next round not announced yet. The last one closed 17 Jan 2026.</p>
+      <p class="fit">The best fit for you. It takes 200L students only, it names Medicine &amp; Surgery, and medical awardees have received N200,000 a year.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://candidate.scholastica.ng" target="_blank" rel="noopener">Open Scholastica</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Check%20Scholastica%20for%20the%20Agbami%20scholarship&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=Agbami%20Medical%20%26%20Engineering%20Professionals%20Scholarship%0ANext%20round%20not%20announced%20yet.%20The%20last%20one%20closed%2017%20Jan%202026.%0Ahttps%3A%2F%2Fcandidate.scholastica.ng&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BINTERVAL%3D2%3BUNTIL%3D20270630T225959Z" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Check%20Scholastica%20for%20the%20Agbami%20scholarship&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=Agbami%20Medical%20%26%20Engineering%20Professionals%20Scholarship%0ANext%20round%20not%20announced%20yet.%20The%20last%20one%20closed%2017%20Jan%202026.%0Ahttps%3A%2F%2Fcandidate.scholastica.ng&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BINTERVAL%3D2%3BUNTIL%3D20270630T225959Z" data-ics="remind-agbami.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every 2 weeks until June, starting Mon 14 Dec 2026, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>Full-time 200L student in Medicine &amp; Surgery, Dentistry, Pharmacy or Engineering.</li><li>Recent rounds asked for a CGPA of about 3.5 out of 5.</li><li>Once you're promoted to 300L you can't apply, so this is a one-session chance.</li></ul>
+          <h4>What you get</h4>
+          <p>N200,000 a year for medical students, renewed while your grades hold.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Scan these now: passport photo on a white background (taken in the last 3 months), school ID, admission letter, O'level result, JAMB result, and your LGA letter of identification.</li><li>Create your account on Scholastica, the portal it runs on, so you're ready the day it opens.</li><li>When the advert appears, apply in the first week. Don't wait for the deadline.</li><li>Shortlisted applicants sit a test. Practise verbal and numerical reasoning questions.</li><li>If you apply for Agbami, you can't apply for the NNPC/Chevron JV scholarship that year.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Check%20Scholastica%20for%20the%20Agbami%20scholarship&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=Agbami%20Medical%20%26%20Engineering%20Professionals%20Scholarship%0ANext%20round%20not%20announced%20yet.%20The%20last%20one%20closed%2017%20Jan%202026.%0Ahttps%3A%2F%2Fcandidate.scholastica.ng&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BINTERVAL%3D2%3BUNTIL%3D20270630T225959Z" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-agbami.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article>
+    <article class="item s-watch" id="esselb">
+      <h3>Enugu State scholarship (ESSELB)</h3>
+      <p class="when">Last round ran only two weeks, 14 to 28 Nov 2025. The 2026 round hasn't been announced.</p>
+      <p class="fit">Only for Enugu State indigenes. If you're from another state, ask your own state's scholarship board when its next award opens.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://apply.esselb.en.gov.ng" target="_blank" rel="noopener">Open the ESSELB portal</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Check%20the%20Enugu%20State%20(ESSELB)%20scholarship%20portal&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=Enugu%20State%20scholarship%20(ESSELB)%0ALast%20round%20ran%20only%20two%20weeks%2C%2014%20to%2028%20Nov%202025.%20The%202026%20round%20hasn't%20been%20announced.%0Ahttps%3A%2F%2Fapply.esselb.en.gov.ng&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BINTERVAL%3D2%3BUNTIL%3D20270228T225959Z" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Check%20the%20Enugu%20State%20(ESSELB)%20scholarship%20portal&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=Enugu%20State%20scholarship%20(ESSELB)%0ALast%20round%20ran%20only%20two%20weeks%2C%2014%20to%2028%20Nov%202025.%20The%202026%20round%20hasn't%20been%20announced.%0Ahttps%3A%2F%2Fapply.esselb.en.gov.ng&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BINTERVAL%3D2%3BUNTIL%3D20270228T225959Z" data-ics="remind-esselb.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every 2 weeks until February, starting Mon 14 Dec 2026, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>Confirmed Enugu State indigene, in 100L or 200L last round.</li><li>Minimum CGPA of 3.0.</li></ul>
+          <h4>What you get</h4>
+          <p>Full tuition. Last round had 500 undergraduate places.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Get your LGA certificate of origin and an attestation letter from your traditional ruler now. These take the longest.</li><li>When the round opens, buy an application voucher at 28 Okpara Avenue (Old CCB Building), Enugu.</li><li>Merge all your documents into one small PDF. Last round capped it at 1 to 2 MB.</li><li>Apply on the portal in the first days of the window.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Check%20the%20Enugu%20State%20(ESSELB)%20scholarship%20portal&amp;dates=20261214T090000/20261214T093000&amp;ctz=Africa/Lagos&amp;details=Enugu%20State%20scholarship%20(ESSELB)%0ALast%20round%20ran%20only%20two%20weeks%2C%2014%20to%2028%20Nov%202025.%20The%202026%20round%20hasn't%20been%20announced.%0Ahttps%3A%2F%2Fapply.esselb.en.gov.ng&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BINTERVAL%3D2%3BUNTIL%3D20270228T225959Z" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-esselb.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article>
+  </section>
+
+  <section id="coming" aria-labelledby="h-coming">
+    <h2 id="h-coming">Coming up</h2>
+    <p class="section-lead">Each one reopens yearly at about the same time. The reminder fires a little before the usual window.</p>
+    <ol class="timeline">
+      <li class="month"><div class="label"><span class="m">Feb</span><span class="y">2027</span></div><div>
+    <article class="item s-upcoming row" id="seplat">
+      <h3>NNPC/Seplat JV National Undergraduate Scholarship</h3>
+      <p class="when">Usually late February. The 2026 round ran 23 Feb to 13 Mar.</p>
+      <p class="fit">Medicine is on the course list. The bar is a high CGPA.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/" target="_blank" rel="noopener">Read the Seplat announcement</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC%2FSeplat%20JV%20scholarship%3A%20window%20usually%20opens%20late%20Feb&amp;dates=20270201T090000/20270201T093000&amp;ctz=Africa/Lagos&amp;details=NNPC%2FSeplat%20JV%20National%20Undergraduate%20Scholarship%0AUsually%20late%20February.%20The%202026%20round%20ran%2023%20Feb%20to%2013%20Mar.%0Ahttps%3A%2F%2Fwww.seplatenergy.com%2Fnews-insights%2Fnews%2Fnnpcseplat-jv-national-undergraduate-scholarship%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC%2FSeplat%20JV%20scholarship%3A%20window%20usually%20opens%20late%20Feb&amp;dates=20270201T090000/20270201T093000&amp;ctz=Africa/Lagos&amp;details=NNPC%2FSeplat%20JV%20National%20Undergraduate%20Scholarship%0AUsually%20late%20February.%20The%202026%20round%20ran%2023%20Feb%20to%2013%20Mar.%0Ahttps%3A%2F%2Fwww.seplatenergy.com%2Fnews-insights%2Fnews%2Fnnpcseplat-jv-national-undergraduate-scholarship%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-seplat.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year on 1 Feb, starting Mon 1 Feb 2027, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>200L or above at a federal or state university.</li><li>CGPA of 3.5 or more.</li><li>5 O'level credits including English and Maths, in one sitting.</li></ul>
+          <h4>What you get</h4>
+          <p>A yearly grant until you finish your degree.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Get a CGPA statement signed by your faculty officer before February.</li><li>Check that your O'level credits came from one sitting.</li><li>Apply in the first week. The window is only about three weeks.</li><li>Use a personal email you check daily. Only shortlisted applicants hear back.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC%2FSeplat%20JV%20scholarship%3A%20window%20usually%20opens%20late%20Feb&amp;dates=20270201T090000/20270201T093000&amp;ctz=Africa/Lagos&amp;details=NNPC%2FSeplat%20JV%20National%20Undergraduate%20Scholarship%0AUsually%20late%20February.%20The%202026%20round%20ran%2023%20Feb%20to%2013%20Mar.%0Ahttps%3A%2F%2Fwww.seplatenergy.com%2Fnews-insights%2Fnews%2Fnnpcseplat-jv-national-undergraduate-scholarship%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-seplat.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article></div></li><li class="month"><div class="label"><span class="m">Mar</span><span class="y">2027</span></div><div>
+    <article class="item s-upcoming row" id="nwag">
+      <h3>NWAG scholarship for female undergraduates</h3>
+      <p class="when">Form usually out in March. The 2026 round closed 31 May.</p>
+      <p class="fit">Women only, with three awards per state of origin, so you only compete with applicants from your own state.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://nwag.org/nigeria-scholarship" target="_blank" rel="noopener">Open the NWAG page</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NWAG%20female%20undergrad%20scholarship%3A%20check%20for%20the%20new%20form&amp;dates=20270315T090000/20270315T093000&amp;ctz=Africa/Lagos&amp;details=NWAG%20scholarship%20for%20female%20undergraduates%0AForm%20usually%20out%20in%20March.%20The%202026%20round%20closed%2031%20May.%0Ahttps%3A%2F%2Fnwag.org%2Fnigeria-scholarship&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NWAG%20female%20undergrad%20scholarship%3A%20check%20for%20the%20new%20form&amp;dates=20270315T090000/20270315T093000&amp;ctz=Africa/Lagos&amp;details=NWAG%20scholarship%20for%20female%20undergraduates%0AForm%20usually%20out%20in%20March.%20The%202026%20round%20closed%2031%20May.%0Ahttps%3A%2F%2Fnwag.org%2Fnigeria-scholarship&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-nwag.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year on 15 Mar, starting Mon 15 Mar 2027, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>Female undergraduate at a Nigerian university.</li><li>Not in final year.</li></ul>
+          <h4>What you get</h4>
+          <p>A one-off award of $100 to $300. There were 111 awards in 2026.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Download the form from the NWAG site when it opens.</li><li>Write the essay on that year's topic. The 2026 topic covered renewable energy, jobs and economic growth.</li><li>Email the form and documents. Put your state of origin and full name in the subject line.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NWAG%20female%20undergrad%20scholarship%3A%20check%20for%20the%20new%20form&amp;dates=20270315T090000/20270315T093000&amp;ctz=Africa/Lagos&amp;details=NWAG%20scholarship%20for%20female%20undergraduates%0AForm%20usually%20out%20in%20March.%20The%202026%20round%20closed%2031%20May.%0Ahttps%3A%2F%2Fnwag.org%2Fnigeria-scholarship&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-nwag.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article></div></li><li class="month"><div class="label"><span class="m">Apr</span><span class="y">2027</span></div><div>
+    <article class="item s-upcoming row" id="fsb">
+      <h3>Federal Government (FSB) Nigerian Scholarship Award</h3>
+      <p class="when">The 2025 round closed 29 May 2025.</p>
+      <p class="fit">Pays well, but needs a very high CGPA.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://education.gov.ng/federal-scholarships/" target="_blank" rel="noopener">Read the FSB page</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Federal%20Govt%20(FSB)%20Nigerian%20Scholarship%20Award%3A%20check%20for%20call&amp;dates=20270401T090000/20270401T093000&amp;ctz=Africa/Lagos&amp;details=Federal%20Government%20(FSB)%20Nigerian%20Scholarship%20Award%0AThe%202025%20round%20closed%2029%20May%202025.%0Ahttps%3A%2F%2Feducation.gov.ng%2Ffederal-scholarships%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Federal%20Govt%20(FSB)%20Nigerian%20Scholarship%20Award%3A%20check%20for%20call&amp;dates=20270401T090000/20270401T093000&amp;ctz=Africa/Lagos&amp;details=Federal%20Government%20(FSB)%20Nigerian%20Scholarship%20Award%0AThe%202025%20round%20closed%2029%20May%202025.%0Ahttps%3A%2F%2Feducation.gov.ng%2Ffederal-scholarships%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-fsb.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year on 1 Apr, starting Thu 1 Apr 2027, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>Second year or above at a federal or state university.</li><li>CGPA of 4.0 or more.</li></ul>
+          <h4>What you get</h4>
+          <p>N250,000 a year to undergraduates in 2025.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Keep your CGPA at 4.0 or above. Below that you can't apply.</li><li>Prepare your CGPA statement and school ID.</li><li>You can't hold an FSB award alongside another award, so decide before you accept.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Federal%20Govt%20(FSB)%20Nigerian%20Scholarship%20Award%3A%20check%20for%20call&amp;dates=20270401T090000/20270401T093000&amp;ctz=Africa/Lagos&amp;details=Federal%20Government%20(FSB)%20Nigerian%20Scholarship%20Award%0AThe%202025%20round%20closed%2029%20May%202025.%0Ahttps%3A%2F%2Feducation.gov.ng%2Ffederal-scholarships%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-fsb.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article>
+    <article class="item s-upcoming row" id="ucef">
+      <h3>UCEF scholarship (South-East and South-South)</h3>
+      <p class="when">The 2026 round closed 31 May.</p>
+      <p class="fit">For Christian students with real financial need. ESUT counts as an eligible university.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://www.ucefs.org" target="_blank" rel="noopener">Open the UCEF site</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=UCEF%20scholarship%20(South-East%2FSouth-South)%3A%20check%20for%20call&amp;dates=20270415T090000/20270415T093000&amp;ctz=Africa/Lagos&amp;details=UCEF%20scholarship%20(South-East%20and%20South-South)%0AThe%202026%20round%20closed%2031%20May.%0Ahttps%3A%2F%2Fwww.ucefs.org&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=UCEF%20scholarship%20(South-East%2FSouth-South)%3A%20check%20for%20call&amp;dates=20270415T090000/20270415T093000&amp;ctz=Africa/Lagos&amp;details=UCEF%20scholarship%20(South-East%20and%20South-South)%0AThe%202026%20round%20closed%2031%20May.%0Ahttps%3A%2F%2Fwww.ucefs.org&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-ucef.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year on 15 Apr, starting Thu 15 Apr 2027, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>Committed Christian with genuine financial need.</li><li>At a federal or state university in the South-East or South-South.</li></ul>
+          <h4>What you get</h4>
+          <p>Full tuition and accommodation.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Read the document list the day the form opens. It changes between rounds.</li><li>Write an honest, specific statement about your financial situation.</li><li>Apply early in the window.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=UCEF%20scholarship%20(South-East%2FSouth-South)%3A%20check%20for%20call&amp;dates=20270415T090000/20270415T093000&amp;ctz=Africa/Lagos&amp;details=UCEF%20scholarship%20(South-East%20and%20South-South)%0AThe%202026%20round%20closed%2031%20May.%0Ahttps%3A%2F%2Fwww.ucefs.org&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-ucef.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article>
+    <article class="item s-upcoming row" id="renaissance">
+      <h3>NNPC-Renaissance JV University Scholarship</h3>
+      <p class="when">The 2026 round ran 30 Apr to 31 May.</p>
+      <p class="fit">Open to students from every state through its national merit category. Check your admission session first.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://renaissanceafrica.com/sustainability/education" target="_blank" rel="noopener">Read the Renaissance page</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC-Renaissance%20JV%20scholarship%3A%20window%20usually%20opens%20end%20of%20April&amp;dates=20270420T090000/20270420T093000&amp;ctz=Africa/Lagos&amp;details=NNPC-Renaissance%20JV%20University%20Scholarship%0AThe%202026%20round%20ran%2030%20Apr%20to%2031%20May.%0Ahttps%3A%2F%2Frenaissanceafrica.com%2Fsustainability%2Feducation&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC-Renaissance%20JV%20scholarship%3A%20window%20usually%20opens%20end%20of%20April&amp;dates=20270420T090000/20270420T093000&amp;ctz=Africa/Lagos&amp;details=NNPC-Renaissance%20JV%20University%20Scholarship%0AThe%202026%20round%20ran%2030%20Apr%20to%2031%20May.%0Ahttps%3A%2F%2Frenaissanceafrica.com%2Fsustainability%2Feducation&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-renaissance.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year on 20 Apr, starting Tue 20 Apr 2027, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>200L, admitted in the session the advert names. The 2026 round wanted 2024/25 admits.</li><li>You can't already hold an oil and gas scholarship.</li></ul>
+          <h4>What you get</h4>
+          <p>A yearly award. The amount isn't published.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Find the admission session on your admission letter and compare it with the advert.</li><li>Keep your scanned documents ready (see the kit below).</li><li>Apply in May if the session matches.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC-Renaissance%20JV%20scholarship%3A%20window%20usually%20opens%20end%20of%20April&amp;dates=20270420T090000/20270420T093000&amp;ctz=Africa/Lagos&amp;details=NNPC-Renaissance%20JV%20University%20Scholarship%0AThe%202026%20round%20ran%2030%20Apr%20to%2031%20May.%0Ahttps%3A%2F%2Frenaissanceafrica.com%2Fsustainability%2Feducation&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-renaissance.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article></div></li><li class="month"><div class="label"><span class="m">Jun</span><span class="y">2027</span></div><div>
+    <article class="item s-upcoming row" id="chevron">
+      <h3>NNPC/Chevron JV National University Scholarship</h3>
+      <p class="when">The 2026 round closed 30 Jun.</p>
+      <p class="fit">Skip it if you applied for Agbami. You can't do both in the same year.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://candidate.scholastica.ng/schemes/2026CNLawards" target="_blank" rel="noopener">See last year's round on Scholastica</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC%2FChevron%20JV%20scholarship%3A%20check%20Scholastica%20(skip%20if%20you%20applied%20for%20Agbami)&amp;dates=20270601T090000/20270601T093000&amp;ctz=Africa/Lagos&amp;details=NNPC%2FChevron%20JV%20National%20University%20Scholarship%0AThe%202026%20round%20closed%2030%20Jun.%0Ahttps%3A%2F%2Fcandidate.scholastica.ng%2Fschemes%2F2026CNLawards&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC%2FChevron%20JV%20scholarship%3A%20check%20Scholastica%20(skip%20if%20you%20applied%20for%20Agbami)&amp;dates=20270601T090000/20270601T093000&amp;ctz=Africa/Lagos&amp;details=NNPC%2FChevron%20JV%20National%20University%20Scholarship%0AThe%202026%20round%20closed%2030%20Jun.%0Ahttps%3A%2F%2Fcandidate.scholastica.ng%2Fschemes%2F2026CNLawards&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-chevron.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year on 1 Jun, starting Tue 1 Jun 2027, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>200L, admitted in the session the advert names. The 2026 round wanted 2024/25 admits.</li><li>Shortlisted applicants sit a CBT.</li></ul>
+          <h4>What you get</h4>
+          <p>A yearly award.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Check your admission session against the advert.</li><li>Practise verbal and numerical reasoning for the CBT.</li><li>Apply through Scholastica only. Chevron doesn't accept open applications.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NNPC%2FChevron%20JV%20scholarship%3A%20check%20Scholastica%20(skip%20if%20you%20applied%20for%20Agbami)&amp;dates=20270601T090000/20270601T093000&amp;ctz=Africa/Lagos&amp;details=NNPC%2FChevron%20JV%20National%20University%20Scholarship%0AThe%202026%20round%20closed%2030%20Jun.%0Ahttps%3A%2F%2Fcandidate.scholastica.ng%2Fschemes%2F2026CNLawards&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-chevron.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article></div></li><li class="month"><div class="label"><span class="m">Aug</span><span class="y">2027</span></div><div>
+    <article class="item s-upcoming row" id="bridge">
+      <h3>Bridge Scholarship</h3>
+      <p class="when">The 2026 round ran 1 Aug to 12 Sep.</p>
+      <p class="fit">For strong students who can't afford school. It's fully funded and includes mentorship.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://thebridgescholarships.com" target="_blank" rel="noopener">Open the Bridge site</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Bridge%20Scholarship%3A%20window%20opens%201%20Aug&amp;dates=20270801T090000/20270801T093000&amp;ctz=Africa/Lagos&amp;details=Bridge%20Scholarship%0AThe%202026%20round%20ran%201%20Aug%20to%2012%20Sep.%0Ahttps%3A%2F%2Fthebridgescholarships.com&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Bridge%20Scholarship%3A%20window%20opens%201%20Aug&amp;dates=20270801T090000/20270801T093000&amp;ctz=Africa/Lagos&amp;details=Bridge%20Scholarship%0AThe%202026%20round%20ran%201%20Aug%20to%2012%20Sep.%0Ahttps%3A%2F%2Fthebridgescholarships.com&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-bridge.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year on 1 Aug, starting Sun 1 Aug 2027, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>At a public university in Nigeria.</li><li>Genuine financial need.</li><li>CGPA of 3.5 out of 5 or more.</li></ul>
+          <h4>What you get</h4>
+          <p>Fully funded, plus mentorship and support moving into a career after graduation.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Write a CV and a personal statement about your situation and goals.</li><li>Get a valid ID (NIN or voter's card) and your admission letter.</li><li>Merge everything into one PDF and submit it through their online form.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Bridge%20Scholarship%3A%20window%20opens%201%20Aug&amp;dates=20270801T090000/20270801T093000&amp;ctz=Africa/Lagos&amp;details=Bridge%20Scholarship%0AThe%202026%20round%20ran%201%20Aug%20to%2012%20Sep.%0Ahttps%3A%2F%2Fthebridgescholarships.com&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-bridge.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article></div></li>
+    </ol>
+  </section>
+
+  <section id="later" aria-labelledby="h-later">
+    <h2 id="h-later">Later in med school</h2>
+    
+    <article class="item s-later" id="mtn">
+      <h3>MTN Foundation Science &amp; Technology Scholarship (medical)</h3>
+      <p class="when">Opens around April each year. You qualify from 400L.</p>
+      <p class="fit">Not yet. It takes medical students at 400L only.</p>
+      <div class="actions">
+        <a class="btn btn-go" href="https://www.mtn.ng/scholarships/" target="_blank" rel="noopener">Open the MTN scholarship page</a>
+        <a class="btn btn-remind" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=MTN%20Foundation%20medical%20scholarship%3A%20apply%20if%20you're%20in%20400L&amp;dates=20280415T090000/20280415T093000&amp;ctz=Africa/Lagos&amp;details=MTN%20Foundation%20Science%20%26%20Technology%20Scholarship%20(medical)%0AOpens%20around%20April%20each%20year.%20You%20qualify%20from%20400L.%0Ahttps%3A%2F%2Fwww.mtn.ng%2Fscholarships%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=MTN%20Foundation%20medical%20scholarship%3A%20apply%20if%20you're%20in%20400L&amp;dates=20280415T090000/20280415T093000&amp;ctz=Africa/Lagos&amp;details=MTN%20Foundation%20Science%20%26%20Technology%20Scholarship%20(medical)%0AOpens%20around%20April%20each%20year.%20You%20qualify%20from%20400L.%0Ahttps%3A%2F%2Fwww.mtn.ng%2Fscholarships%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" data-ics="remind-mtn.ics" target="_blank" rel="noopener">Remind me</a>
+      </div>
+      <p class="remind-note">Reminder: Every year from Apr 2028, starting Sat 15 Apr 2028, 9am</p>
+      <details>
+        <summary>Who qualifies and how to prepare</summary>
+        <div class="details-body">
+          <h4>Who qualifies</h4>
+          <ul><li>400L medical student at a public university.</li></ul>
+          <h4>What you get</h4>
+          <p>N300,000 a year. There were 100 places for medical students in 2026.</p>
+          <h4>How to prepare</h4>
+          <ol><li>Keep your grades up through 300L.</li><li>Apply in the April after you reach 400L.</li></ol>
+          
+          <p class="alt-cal ics-only">Other ways to save the reminder: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=MTN%20Foundation%20medical%20scholarship%3A%20apply%20if%20you're%20in%20400L&amp;dates=20280415T090000/20280415T093000&amp;ctz=Africa/Lagos&amp;details=MTN%20Foundation%20Science%20%26%20Technology%20Scholarship%20(medical)%0AOpens%20around%20April%20each%20year.%20You%20qualify%20from%20400L.%0Ahttps%3A%2F%2Fwww.mtn.ng%2Fscholarships%2F&amp;recur=RRULE%3AFREQ%3DYEARLY" target="_blank" rel="noopener">Google Calendar</a> or <a href="remind-mtn.ics">calendar file for iPhone and Samsung</a>.</p>
+        </div>
+      </details>
+    </article>
+  </section>
+
+  <section id="kit-section" aria-labelledby="h-kit">
+    <h2 id="h-kit">Your document kit</h2>
+    <p class="section-lead">Most portals ask for the same files. Scan each one once as a clear PDF and keep them in one folder. <span class="kit-count" aria-live="polite"></span></p>
+    <ul class="kit">
+      <li><label><input type="checkbox" data-kit="0"><span>Passport photo on a white background, taken in the last 3 months</span></label></li><li><label><input type="checkbox" data-kit="1"><span>School ID card and admission letter (the letter shows your admission session)</span></label></li><li><label><input type="checkbox" data-kit="2"><span>O'level result and JAMB result slip</span></label></li><li><label><input type="checkbox" data-kit="3"><span>Latest result or transcript showing your CGPA, signed by your HOD or faculty officer</span></label></li><li><label><input type="checkbox" data-kit="4"><span>LGA letter of identification and birth certificate</span></label></li><li><label><input type="checkbox" data-kit="5"><span>NIN slip, BVN, and a bank account in your own name</span></label></li><li><label><input type="checkbox" data-kit="6"><span>A 400-word personal statement covering why medicine, your money situation and any leadership or service</span></label></li><li><label><input type="checkbox" data-kit="7"><span>Two referees: a lecturer, plus a pastor or community leader</span></label></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-closed">
+    <h2 id="h-closed">Closed or not for you</h2>
+    <ul class="plain">
+      <li><strong>NNPC/TotalEnergies National Merit Scholarship (NMSS)</strong>Closed 7 Dec 2026. It's for 100L and 200L only, so it matters again only if the next round opens while you're still in 200L.</li><li><strong>NLNG Undergraduate Scholarship</strong>First-year students only.</li><li><strong>WAAW Foundation</strong>Excludes medical and nursing students.</li><li><strong>Female Scholars Foundation</strong>For new admits aged 20 or under with a 2026 JAMB score of 240 or more.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-rules">
+    <h2 id="h-rules">Ground rules</h2>
+    <ul class="rules">
+      <li>Every scheme here is free. If anyone asks you for money, an agent fee or a "CBT PIN", it's a scam.</li>
+      <li>Apply only through the official links here or the sponsor's own advert, never a forwarded WhatsApp link.</li>
+      <li>Apply to as many as you can. Check the rules before you accept: Renaissance bars anyone already holding an oil and gas scholarship, and an FSB award can't be held alongside another one.</li>
+    </ul>
+  </section>
+</main>
+<footer class="wrap">
+  <h2>Sources</h2>
+  <ul><li><a href="https://portal.nelf.gov.ng" target="_blank" rel="noopener">NELFUND portal</a></li><li><a href="https://gazettengr.com/?p=488993" target="_blank" rel="noopener">ESUT NELFUND uptake (Gazette NGR)</a></li><li><a href="https://www.mediangr.com.ng/education/scholarship/undergraduate/agbami-scholarship/18874/" target="_blank" rel="noopener">Agbami 2026 round (Mediang)</a></li><li><a href="https://guardian.ng/?p=2721006" target="_blank" rel="noopener">Enugu ESSELB 2025 round (Guardian)</a></li><li><a href="https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/" target="_blank" rel="noopener">NNPC/Seplat JV (Seplat Energy)</a></li><li><a href="https://renaissanceafrica.com/sustainability/education" target="_blank" rel="noopener">NNPC-Renaissance JV (Renaissance)</a></li><li><a href="https://education.gov.ng/federal-scholarships/" target="_blank" rel="noopener">FSB awards (Federal Ministry of Education)</a></li><li><a href="https://www.scholarshiptab.com/scholarships/nnpc-limited-totalenergies-national-merit-scholarship-scheme-nmss-2026-2027" target="_blank" rel="noopener">NNPC/TotalEnergies NMSS 2026/27 (ScholarshipTab)</a></li><li><a href="https://opportunityinside.com/scholarships/bridge-scholarship-program-nigeria-2026.html" target="_blank" rel="noopener">Bridge Scholarship 2026 (Opportunity Inside)</a></li><li><a href="https://myschoolgist.com/news/nwag-2026-scholarship-awards-nigeria/" target="_blank" rel="noopener">NWAG 2026 (MySchoolGist)</a></li></ul>
+</footer>
+<script>
+(function(){
+  var ua = navigator.userAgent || "";
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  // Inside a Claude page frame, calendar files can't open, so every phone gets the Google Calendar link there.
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  document.documentElement.className += (ios && !framed) ? " is-ios" : android ? " is-android" : "";
+  if (framed) document.querySelectorAll(".ics-only").forEach(function(el){ el.remove(); });
+  if (ios && !framed) {
+    document.querySelectorAll(".btn-remind").forEach(function(a){
+      a.setAttribute("href", a.getAttribute("data-ics"));
+      a.removeAttribute("target");
+    });
+  }
+  // Live countdown, in Lagos time, so the page stays right between updates.
+  var fmt = new Intl.DateTimeFormat("en-CA", {timeZone: "Africa/Lagos", year: "numeric", month: "2-digit", day: "2-digit"});
+  var parts = fmt.format(new Date()).split("-").map(Number);
+  var today = Date.UTC(parts[0], parts[1] - 1, parts[2]);
+  document.querySelectorAll("[data-deadline]").forEach(function(el){
+    var d = el.getAttribute("data-deadline").split("-").map(Number);
+    var n = Math.round((Date.UTC(d[0], d[1] - 1, d[2]) - today) / 86400000);
+    var cd = el.querySelector(".countdown");
+    if (n < 0) { cd.innerHTML = '<span class="unit">Closed</span>'; el.classList.remove("urgent"); return; }
+    cd.querySelector(".num").textContent = n;
+    cd.querySelector(".unit").textContent = n === 0 ? "Closes today" : (n === 1 ? "day left" : "days left");
+    if (n === 0) cd.querySelector(".num").textContent = "";
+    if (n <= 7) el.classList.add("urgent");
+  });
+  // Document kit ticks stay on this phone.
+  var KEY = "scholarship-kit";
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+  var boxes = document.querySelectorAll("[data-kit]");
+  var count = document.querySelector(".kit-count");
+  function update(){
+    var done = 0; boxes.forEach(function(b){ if (b.checked) done++; });
+    count.textContent = done + " of " + boxes.length + " ready.";
+  }
+  boxes.forEach(function(b){
+    b.checked = !!saved[b.getAttribute("data-kit")];
+    b.addEventListener("change", function(){
+      saved[b.getAttribute("data-kit")] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      update();
+    });
+  });
+  update();
+})();
+</script>
+</body>
+</html>

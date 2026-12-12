@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agbami-20261214@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20261214T080000Z
+DTEND:20261214T083000Z
+SUMMARY:Check Scholastica for the Agbami scholarship
+DESCRIPTION:Next round not announced yet. The last one closed 17 Jan 2026.\
+ nhttps://candidate.scholastica.ng
+URL:https://candidate.scholastica.ng
+RRULE:FREQ=WEEKLY;INTERVAL=2;UNTIL=20270630T225959Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Check Scholastica for the Agbami scholarship
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

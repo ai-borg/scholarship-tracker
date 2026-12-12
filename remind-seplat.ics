@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seplat-20270201@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270201T080000Z
+DTEND:20270201T083000Z
+SUMMARY:NNPC/Seplat JV scholarship: window usually opens late Feb
+DESCRIPTION:Usually late February. The 2026 round ran 23 Feb to 13 Mar.\nht
+ tps://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-under
+ graduate-scholarship/
+URL:https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-
+ undergraduate-scholarship/
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NNPC/Seplat JV scholarship: window usually opens late Feb
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

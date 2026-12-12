@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:esselb-20261214@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20261214T080000Z
+DTEND:20261214T083000Z
+SUMMARY:Check the Enugu State (ESSELB) scholarship portal
+DESCRIPTION:Last round ran only two weeks\, 14 to 28 Nov 2025. The 2026 rou
+ nd hasn't been announced.\nhttps://apply.esselb.en.gov.ng
+URL:https://apply.esselb.en.gov.ng
+RRULE:FREQ=WEEKLY;INTERVAL=2;UNTIL=20270228T225959Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Check the Enugu State (ESSELB) scholarship portal
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

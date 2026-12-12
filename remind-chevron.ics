@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chevron-20270601@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20270601T080000Z
+DTEND:20270601T083000Z
+SUMMARY:NNPC/Chevron JV scholarship: check Scholastica (skip if you applied
+  for Agbami)
+DESCRIPTION:The 2026 round closed 30 Jun.\nhttps://candidate.scholastica.ng
+ /schemes/2026CNLawards
+URL:https://candidate.scholastica.ng/schemes/2026CNLawards
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NNPC/Chevron JV scholarship: check Scholastica (skip if you app
+ lied for Agbami)
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

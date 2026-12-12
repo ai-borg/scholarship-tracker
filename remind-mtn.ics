@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mtn-20280415@scholarship-tracker
+DTSTAMP:20261212T111958Z
+DTSTART:20280415T080000Z
+DTEND:20280415T083000Z
+SUMMARY:MTN Foundation medical scholarship: apply if you're in 400L
+DESCRIPTION:Opens around April each year. You qualify from 400L.\nhttps://w
+ ww.mtn.ng/scholarships/
+URL:https://www.mtn.ng/scholarships/
+RRULE:FREQ=YEARLY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MTN Foundation medical scholarship: apply if you're in 400L
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
