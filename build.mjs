@@ -168,7 +168,7 @@ header.top .updated{margin-top:14px;font-size:15px;color:#A9C2C1}
 main section{padding:30px 0 6px}
 h2{font-size:22px;line-height:1.25;margin:0 0 4px}
 .section-lead{margin:0 0 16px;color:var(--muted)}
-.item{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c,var(--later));
+.item{background:var(--card);border:1px solid var(--line);
   border-radius:var(--radius-lg);padding:18px 18px 14px;margin:0 0 14px}
 .s-open{--c:var(--open)} .s-watch{--c:var(--watch)} .s-upcoming{--c:var(--ink)} .s-later{--c:var(--later)}
 .urgent{--c:var(--urgent)}
@@ -179,7 +179,8 @@ h2{font-size:22px;line-height:1.25;margin:0 0 4px}
 .countdown{margin:0 0 6px;color:var(--c);line-height:1}
 .countdown .num{font-size:64px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .countdown .unit{font-size:20px;font-weight:700}
-.s-open{padding-top:22px}
+.s-open{padding-top:22px;background:#EDF6F0;border-color:#C9E2D3}
+.s-open.urgent{background:#FCEEEC;border-color:#F1CBC6}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;
   border-radius:var(--radius-sm);font-weight:700;text-decoration:none;font-size:16px;flex:1 1 auto}
@@ -197,7 +198,7 @@ details[open] summary::before{content:"\\2212"}
 .details-body li{margin:3px 0}
 .caution{background:#FFF4E5;border-radius:var(--radius-sm);padding:10px 12px;margin:14px 0 0}
 .alt-cal{font-size:14px;color:var(--muted);margin:14px 0 4px}
-.android-tip,.ios-all{display:none;font-size:15px;background:#E8F1EC;border-radius:var(--radius-sm);padding:10px 12px;margin:0 0 16px}
+.android-tip,.ios-all{display:none;margin:0 0 12px}
 .is-android .android-tip,.is-ios .ios-all{display:block}
 /* timeline of upcoming windows */
 .timeline{list-style:none;margin:0;padding:0}
@@ -240,12 +241,8 @@ footer ul{padding-left:20px}
   </div>
 </header>
 <main class="wrap">
-  <p class="android-tip" style="margin-top:20px">On Android, <strong>Remind me</strong> opens Google Calendar with the event filled in, so just tap Save. If the Calendar app opens without the event, press and hold <strong>Remind me</strong>, choose Open in new tab, then tap Save.</p>
-  <p class="ios-all" style="margin-top:20px">On iPhone, <strong>Remind me</strong> opens Add to Calendar. To save every reminder in one go, tap <a href="remind-all.ics">Add all reminders</a>.</p>
-
   <section id="now" aria-labelledby="h-now">
     <h2 id="h-now">Open now</h2>
-    <p class="section-lead">Apply for these before they close.</p>
     ${open.length ? open.map(openCard).join("") : `<p>Nothing is open right now. The next windows are below.</p>`}
   </section>
 
@@ -281,6 +278,13 @@ footer ul{padding-left:20px}
     <ul class="plain">
       ${[...data.closed, ...data.skip].map((c) => `<li><strong>${esc(c.name)}</strong>${esc(c.note)}</li>`).join("")}
     </ul>
+  </section>
+
+  <section aria-labelledby="h-rem">
+    <h2 id="h-rem">About the reminders</h2>
+    <p>Each reminder is a 30-minute event at 9am, so your calendar notifies you that morning.</p>
+  <p class="android-tip">On Android, <strong>Remind me</strong> opens Google Calendar with the event filled in, so just tap Save. If the Calendar app opens without the event, press and hold <strong>Remind me</strong>, choose Open in new tab, then tap Save.</p>
+  <p class="ios-all">On iPhone, <strong>Remind me</strong> opens Add to Calendar. To save every reminder in one go, tap <a href="remind-all.ics">Add all reminders</a>.</p>
   </section>
 
   <section aria-labelledby="h-rules">

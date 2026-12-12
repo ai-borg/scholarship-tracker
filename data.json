@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-12",
   "title": "Scholarships for a 200L MBBS student at ESUT",
-  "intro": "Every scheme a 200-level medical student at ESUT can use, what to prepare, and a reminder button for each one. Updated every 3 days.",
+  "intro": "Every scheme a 200-level medical student at ESUT can use, what to prepare for each one, and a button that saves a reminder to your calendar.",
   "scholarships": [
     {
       "id": "nelfund",
@@ -24,7 +24,11 @@
       "caution": "It's a loan. Repayment starts two years after NYSC. It's voluntary, so take it only if fees are a real strain.",
       "link": "https://portal.nelf.gov.ng",
       "linkLabel": "Open the NELFUND portal",
-      "remind": { "title": "Finish NELFUND loan application (portal closes 31 Dec)", "date": "2026-12-14", "rrule": null }
+      "remind": {
+        "title": "Finish NELFUND loan application (portal closes 31 Dec)",
+        "date": "2026-12-14",
+        "rrule": null
+      }
     },
     {
       "id": "agbami",
@@ -47,7 +51,12 @@
       ],
       "link": "https://candidate.scholastica.ng",
       "linkLabel": "Open Scholastica",
-      "remind": { "title": "Check Scholastica for the Agbami scholarship", "date": "2026-12-14", "rrule": "FREQ=WEEKLY;INTERVAL=2;UNTIL=20270630T225959Z", "repeatText": "Every 2 weeks until June" }
+      "remind": {
+        "title": "Check Scholastica for the Agbami scholarship",
+        "date": "2026-12-14",
+        "rrule": "FREQ=WEEKLY;INTERVAL=2;UNTIL=20270630T225959Z",
+        "repeatText": "Every 2 weeks until June"
+      }
     },
     {
       "id": "esselb",
@@ -68,7 +77,12 @@
       ],
       "link": "https://apply.esselb.en.gov.ng",
       "linkLabel": "Open the ESSELB portal",
-      "remind": { "title": "Check the Enugu State (ESSELB) scholarship portal", "date": "2026-12-14", "rrule": "FREQ=WEEKLY;INTERVAL=2;UNTIL=20270228T225959Z", "repeatText": "Every 2 weeks until February" }
+      "remind": {
+        "title": "Check the Enugu State (ESSELB) scholarship portal",
+        "date": "2026-12-14",
+        "rrule": "FREQ=WEEKLY;INTERVAL=2;UNTIL=20270228T225959Z",
+        "repeatText": "Every 2 weeks until February"
+      }
     },
     {
       "id": "seplat",
@@ -91,7 +105,12 @@
       ],
       "link": "https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/",
       "linkLabel": "Read the Seplat announcement",
-      "remind": { "title": "NNPC/Seplat JV scholarship: window usually opens late Feb", "date": "2027-02-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Feb" }
+      "remind": {
+        "title": "NNPC/Seplat JV scholarship: window usually opens late Feb",
+        "date": "2027-02-01",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year on 1 Feb"
+      }
     },
     {
       "id": "nwag",
@@ -112,7 +131,12 @@
       ],
       "link": "https://nwag.org/nigeria-scholarship",
       "linkLabel": "Open the NWAG page",
-      "remind": { "title": "NWAG female undergrad scholarship: check for the new form", "date": "2027-03-15", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 15 Mar" }
+      "remind": {
+        "title": "NWAG female undergrad scholarship: check for the new form",
+        "date": "2027-03-15",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year on 15 Mar"
+      }
     },
     {
       "id": "fsb",
@@ -133,7 +157,12 @@
       ],
       "link": "https://education.gov.ng/federal-scholarships/",
       "linkLabel": "Read the FSB page",
-      "remind": { "title": "Federal Govt (FSB) Nigerian Scholarship Award: check for call", "date": "2027-04-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Apr" }
+      "remind": {
+        "title": "Federal Govt (FSB) Nigerian Scholarship Award: check for call",
+        "date": "2027-04-01",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year on 1 Apr"
+      }
     },
     {
       "id": "ucef",
@@ -154,7 +183,12 @@
       ],
       "link": "https://www.ucefs.org",
       "linkLabel": "Open the UCEF site",
-      "remind": { "title": "UCEF scholarship (South-East/South-South): check for call", "date": "2027-04-15", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 15 Apr" }
+      "remind": {
+        "title": "UCEF scholarship (South-East/South-South): check for call",
+        "date": "2027-04-15",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year on 15 Apr"
+      }
     },
     {
       "id": "renaissance",
@@ -175,7 +209,12 @@
       ],
       "link": "https://renaissanceafrica.com/sustainability/education",
       "linkLabel": "Read the Renaissance page",
-      "remind": { "title": "NNPC-Renaissance JV scholarship: window usually opens end of April", "date": "2027-04-20", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 20 Apr" }
+      "remind": {
+        "title": "NNPC-Renaissance JV scholarship: window usually opens end of April",
+        "date": "2027-04-20",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year on 20 Apr"
+      }
     },
     {
       "id": "chevron",
@@ -196,7 +235,12 @@
       ],
       "link": "https://candidate.scholastica.ng/schemes/2026CNLawards",
       "linkLabel": "See last year's round on Scholastica",
-      "remind": { "title": "NNPC/Chevron JV scholarship: check Scholastica (skip if you applied for Agbami)", "date": "2027-06-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Jun" }
+      "remind": {
+        "title": "NNPC/Chevron JV scholarship: check Scholastica (skip if you applied for Agbami)",
+        "date": "2027-06-01",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year on 1 Jun"
+      }
     },
     {
       "id": "bridge",
@@ -218,7 +262,12 @@
       ],
       "link": "https://thebridgescholarships.com",
       "linkLabel": "Open the Bridge site",
-      "remind": { "title": "Bridge Scholarship: window opens 1 Aug", "date": "2027-08-01", "rrule": "FREQ=YEARLY", "repeatText": "Every year on 1 Aug" }
+      "remind": {
+        "title": "Bridge Scholarship: window opens 1 Aug",
+        "date": "2027-08-01",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year on 1 Aug"
+      }
     },
     {
       "id": "mtn",
@@ -237,16 +286,33 @@
       ],
       "link": "https://www.mtn.ng/scholarships/",
       "linkLabel": "Open the MTN scholarship page",
-      "remind": { "title": "MTN Foundation medical scholarship: apply if you're in 400L", "date": "2028-04-15", "rrule": "FREQ=YEARLY", "repeatText": "Every year from Apr 2028" }
+      "remind": {
+        "title": "MTN Foundation medical scholarship: apply if you're in 400L",
+        "date": "2028-04-15",
+        "rrule": "FREQ=YEARLY",
+        "repeatText": "Every year from Apr 2028"
+      }
     }
   ],
   "closed": [
-    { "name": "NNPC/TotalEnergies National Merit Scholarship (NMSS)", "note": "Closed 7 Dec 2026. It's for 100L and 200L only, so it matters again only if the next round opens while you're still in 200L." }
+    {
+      "name": "NNPC/TotalEnergies National Merit Scholarship (NMSS)",
+      "note": "Closed 7 Dec 2026. It's for 100L and 200L only, so it matters again only if the next round opens while you're still in 200L."
+    }
   ],
   "skip": [
-    { "name": "NLNG Undergraduate Scholarship", "note": "First-year students only." },
-    { "name": "WAAW Foundation", "note": "Excludes medical and nursing students." },
-    { "name": "Female Scholars Foundation", "note": "For new admits aged 20 or under with a 2026 JAMB score of 240 or more." }
+    {
+      "name": "NLNG Undergraduate Scholarship",
+      "note": "First-year students only."
+    },
+    {
+      "name": "WAAW Foundation",
+      "note": "Excludes medical and nursing students."
+    },
+    {
+      "name": "Female Scholars Foundation",
+      "note": "For new admits aged 20 or under with a 2026 JAMB score of 240 or more."
+    }
   ],
   "kit": [
     "Passport photo on a white background, taken in the last 3 months",
@@ -259,15 +325,45 @@
     "Two referees: a lecturer, plus a pastor or community leader"
   ],
   "sources": [
-    ["NELFUND portal", "https://portal.nelf.gov.ng"],
-    ["ESUT NELFUND uptake (Gazette NGR)", "https://gazettengr.com/?p=488993"],
-    ["Agbami 2026 round (Mediang)", "https://www.mediangr.com.ng/education/scholarship/undergraduate/agbami-scholarship/18874/"],
-    ["Enugu ESSELB 2025 round (Guardian)", "https://guardian.ng/?p=2721006"],
-    ["NNPC/Seplat JV (Seplat Energy)", "https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/"],
-    ["NNPC-Renaissance JV (Renaissance)", "https://renaissanceafrica.com/sustainability/education"],
-    ["FSB awards (Federal Ministry of Education)", "https://education.gov.ng/federal-scholarships/"],
-    ["NNPC/TotalEnergies NMSS 2026/27 (ScholarshipTab)", "https://www.scholarshiptab.com/scholarships/nnpc-limited-totalenergies-national-merit-scholarship-scheme-nmss-2026-2027"],
-    ["Bridge Scholarship 2026 (Opportunity Inside)", "https://opportunityinside.com/scholarships/bridge-scholarship-program-nigeria-2026.html"],
-    ["NWAG 2026 (MySchoolGist)", "https://myschoolgist.com/news/nwag-2026-scholarship-awards-nigeria/"]
+    [
+      "NELFUND portal",
+      "https://portal.nelf.gov.ng"
+    ],
+    [
+      "ESUT NELFUND uptake (Gazette NGR)",
+      "https://gazettengr.com/?p=488993"
+    ],
+    [
+      "Agbami 2026 round (Mediang)",
+      "https://www.mediangr.com.ng/education/scholarship/undergraduate/agbami-scholarship/18874/"
+    ],
+    [
+      "Enugu ESSELB 2025 round (Guardian)",
+      "https://guardian.ng/?p=2721006"
+    ],
+    [
+      "NNPC/Seplat JV (Seplat Energy)",
+      "https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/"
+    ],
+    [
+      "NNPC-Renaissance JV (Renaissance)",
+      "https://renaissanceafrica.com/sustainability/education"
+    ],
+    [
+      "FSB awards (Federal Ministry of Education)",
+      "https://education.gov.ng/federal-scholarships/"
+    ],
+    [
+      "NNPC/TotalEnergies NMSS 2026/27 (ScholarshipTab)",
+      "https://www.scholarshiptab.com/scholarships/nnpc-limited-totalenergies-national-merit-scholarship-scheme-nmss-2026-2027"
+    ],
+    [
+      "Bridge Scholarship 2026 (Opportunity Inside)",
+      "https://opportunityinside.com/scholarships/bridge-scholarship-program-nigeria-2026.html"
+    ],
+    [
+      "NWAG 2026 (MySchoolGist)",
+      "https://myschoolgist.com/news/nwag-2026-scholarship-awards-nigeria/"
+    ]
   ]
 }

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scholarships for a 200L MBBS student at ESUT</title>
 <meta name="claude:search" content="A one-page scholarship tracker for a medical student: what is open now with a countdown, what could open soon, and what reopens later in the year. Each scholarship has the official link, eligibility, preparation steps and a button that saves a calendar reminder. It looks like a clean mobile checklist with colour-coded status bars.">
-<meta name="description" content="Every scheme a 200-level medical student at ESUT can use, what to prepare, and a reminder button for each one. Updated every 3 days.">
+<meta name="description" content="Every scheme a 200-level medical student at ESUT can use, what to prepare for each one, and a button that saves a reminder to your calendar.">
 <meta name="theme-color" content="#13303A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,7 @@ header.top .updated{margin-top:14px;font-size:15px;color:#A9C2C1}
 main section{padding:30px 0 6px}
 h2{font-size:22px;line-height:1.25;margin:0 0 4px}
 .section-lead{margin:0 0 16px;color:var(--muted)}
-.item{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c,var(--later));
+.item{background:var(--card);border:1px solid var(--line);
   border-radius:var(--radius-lg);padding:18px 18px 14px;margin:0 0 14px}
 .s-open{--c:var(--open)} .s-watch{--c:var(--watch)} .s-upcoming{--c:var(--ink)} .s-later{--c:var(--later)}
 .urgent{--c:var(--urgent)}
@@ -41,7 +41,8 @@ h2{font-size:22px;line-height:1.25;margin:0 0 4px}
 .countdown{margin:0 0 6px;color:var(--c);line-height:1}
 .countdown .num{font-size:64px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .countdown .unit{font-size:20px;font-weight:700}
-.s-open{padding-top:22px}
+.s-open{padding-top:22px;background:#EDF6F0;border-color:#C9E2D3}
+.s-open.urgent{background:#FCEEEC;border-color:#F1CBC6}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;
   border-radius:var(--radius-sm);font-weight:700;text-decoration:none;font-size:16px;flex:1 1 auto}
@@ -59,7 +60,7 @@ details[open] summary::before{content:"\2212"}
 .details-body li{margin:3px 0}
 .caution{background:#FFF4E5;border-radius:var(--radius-sm);padding:10px 12px;margin:14px 0 0}
 .alt-cal{font-size:14px;color:var(--muted);margin:14px 0 4px}
-.android-tip,.ios-all{display:none;font-size:15px;background:#E8F1EC;border-radius:var(--radius-sm);padding:10px 12px;margin:0 0 16px}
+.android-tip,.ios-all{display:none;margin:0 0 12px}
 .is-android .android-tip,.is-ios .ios-all{display:block}
 /* timeline of upcoming windows */
 .timeline{list-style:none;margin:0;padding:0}
@@ -97,17 +98,13 @@ footer ul{padding-left:20px}
 <header class="top">
   <div class="wrap">
     <h1>Scholarships for a 200L MBBS student at ESUT</h1>
-    <p>Every scheme a 200-level medical student at ESUT can use, what to prepare, and a reminder button for each one. Updated every 3 days.</p>
+    <p>Every scheme a 200-level medical student at ESUT can use, what to prepare for each one, and a button that saves a reminder to your calendar.</p>
     <p class="updated">Last updated 12 December 2026. Checked again every 3 days.</p>
   </div>
 </header>
 <main class="wrap">
-  <p class="android-tip" style="margin-top:20px">On Android, <strong>Remind me</strong> opens Google Calendar with the event filled in, so just tap Save. If the Calendar app opens without the event, press and hold <strong>Remind me</strong>, choose Open in new tab, then tap Save.</p>
-  <p class="ios-all" style="margin-top:20px">On iPhone, <strong>Remind me</strong> opens Add to Calendar. To save every reminder in one go, tap <a href="remind-all.ics">Add all reminders</a>.</p>
-
   <section id="now" aria-labelledby="h-now">
     <h2 id="h-now">Open now</h2>
-    <p class="section-lead">Apply for these before they close.</p>
     
     <article class="item s-open" id="nelfund" data-deadline="2026-12-31">
       <p class="countdown"><span class="num">19</span> <span class="unit">days left</span></p>
@@ -397,6 +394,13 @@ footer ul{padding-left:20px}
     <ul class="plain">
       <li><strong>NNPC/TotalEnergies National Merit Scholarship (NMSS)</strong>Closed 7 Dec 2026. It's for 100L and 200L only, so it matters again only if the next round opens while you're still in 200L.</li><li><strong>NLNG Undergraduate Scholarship</strong>First-year students only.</li><li><strong>WAAW Foundation</strong>Excludes medical and nursing students.</li><li><strong>Female Scholars Foundation</strong>For new admits aged 20 or under with a 2026 JAMB score of 240 or more.</li>
     </ul>
+  </section>
+
+  <section aria-labelledby="h-rem">
+    <h2 id="h-rem">About the reminders</h2>
+    <p>Each reminder is a 30-minute event at 9am, so your calendar notifies you that morning.</p>
+  <p class="android-tip">On Android, <strong>Remind me</strong> opens Google Calendar with the event filled in, so just tap Save. If the Calendar app opens without the event, press and hold <strong>Remind me</strong>, choose Open in new tab, then tap Save.</p>
+  <p class="ios-all">On iPhone, <strong>Remind me</strong> opens Add to Calendar. To save every reminder in one go, tap <a href="remind-all.ics">Add all reminders</a>.</p>
   </section>
 
   <section aria-labelledby="h-rules">
