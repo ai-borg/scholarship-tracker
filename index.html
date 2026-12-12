@@ -3,54 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scholarships for a 200L MBBS student at ESUT</title>
+<title>Nickie's Scholarship Board</title>
 <meta name="claude:search" content="A one-page scholarship tracker for a medical student: what is open now with a countdown, what could open soon, and what reopens later in the year. Each scholarship has the official link, eligibility, preparation steps and a button that saves a calendar reminder. It looks like a clean mobile checklist with colour-coded status bars.">
-<meta name="description" content="Every scheme a 200-level medical student at ESUT can use, what to prepare for each one, and a button that saves a reminder to your calendar.">
-<meta name="theme-color" content="#13303A">
+<meta name="description" content="Every scholarship you can use as a 200-level medical student at ESUT, how to prepare for each one, and a button that saves a reminder to your calendar.">
+<meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#13303A; --paper:#F4F6F3; --card:#FFFFFF; --line:#D5DDD8; --muted:#4F6168;
-  --open:#1D7A4C; --watch:#A35F00; --later:#66777D; --urgent:#B42318;
-  --radius-lg:14px; --radius-sm:8px;
+  --black:#000; --ink:#121212; --paper:#FFFFFF; --soft:#F5F6FA; --line:#E2E4EA; --muted:#5A5F6B;
+  --blue:#1747D6; --blue-deep:#0F2F94; --yellow:#FFD23F; --gold:#C9A227; --gold-ink:#8A6D12; --urgent:#C0261A;
+  --radius-lg:16px; --radius-sm:10px;
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
 }
-*{box-sizing:border-box}
+*{box-sizing:border-box;min-width:0}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);
+body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
   font:17px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--ink);text-underline-offset:3px}
-a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--open);outline-offset:3px;border-radius:4px}
-.wrap{max-width:640px;margin:0 auto;padding:0 20px}
-header.top{background:var(--ink);color:#fff;padding:36px 0 30px}
-header.top h1{font-size:30px;line-height:1.15;margin:0 0 12px;letter-spacing:-.01em;max-width:18ch}
-header.top p{margin:0;color:#D6E3E2;max-width:56ch}
-header.top .updated{margin-top:14px;font-size:15px;color:#A9C2C1}
-main section{padding:30px 0 6px}
-h2{font-size:22px;line-height:1.25;margin:0 0 4px}
-.section-lead{margin:0 0 16px;color:var(--muted)}
-.item{background:var(--card);border:1px solid var(--line);
-  border-radius:var(--radius-lg);padding:18px 18px 14px;margin:0 0 14px}
-.s-open{--c:var(--open)} .s-watch{--c:var(--watch)} .s-upcoming{--c:var(--ink)} .s-later{--c:var(--later)}
-.urgent{--c:var(--urgent)}
-.item h3{font-size:19px;line-height:1.3;margin:0 0 4px}
-.when{margin:0 0 8px;font-weight:700;color:var(--c)}
-.s-upcoming .when{color:var(--muted)}
-.fit{margin:0 0 14px}
-.countdown{margin:0 0 6px;color:var(--c);line-height:1}
-.countdown .num{font-size:64px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.countdown .unit{font-size:20px;font-weight:700}
-.s-open{padding-top:22px;background:#EDF6F0;border-color:#C9E2D3}
-.s-open.urgent{background:#FCEEEC;border-color:#F1CBC6}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+.wrap{max-width:660px;margin:0 auto;padding:0 20px}
+header.top{background:var(--black);color:#fff;padding:40px 0 34px;border-bottom:4px solid var(--gold)}
+header.top .mark{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;margin:0;color:var(--gold);letter-spacing:-.01em}
+header.top h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.08;margin:2px 0 16px;color:#fff}
+header.top p{margin:0;color:#D9DCE4;max-width:54ch}
+header.top .updated{margin-top:14px;font-size:15px;color:#9EA4B2}
+main section{padding:34px 0 6px}
+h2{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15;margin:0 0 6px;color:var(--black)}
+.section-lead{margin:0 0 18px;color:var(--muted)}
+.item{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:20px 20px 16px;margin:0 0 16px}
+.item h3{font-size:19px;line-height:1.3;margin:0 0 4px;color:var(--black)}
+.when{margin:0 0 8px;font-weight:700;color:var(--blue)}
+.s-watch .when{color:var(--gold-ink)}
+.s-upcoming .when,.s-later .when{color:var(--muted)}
+.fit{margin:0 0 16px}
+/* the open scheme is the one loud thing on the page */
+.s-open{background:var(--blue);border-color:var(--blue);color:#fff;padding-top:24px}
+.s-open h3{color:#fff}
+.s-open .when{color:var(--yellow)}
+.s-open .fit{color:#E4EAFF}
+.s-open .remind-note{color:#C9D5FF}
+.s-open details{border-top-color:rgba(255,255,255,.25)}
+.s-open a{color:#fff}
+.s-open .caution{background:rgba(0,0,0,.25);color:#fff}
+.s-open .btn-go{background:var(--yellow);color:var(--black)}
+.s-open .btn-remind{background:transparent;color:#fff;border-color:#fff}
+.s-open.urgent{background:var(--black);border-color:var(--black)}
+.countdown{margin:0 0 8px;color:var(--yellow);line-height:1}
+.countdown .num{font-family:var(--serif);font-size:76px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.countdown .unit{font-size:20px;font-weight:700;margin-left:4px}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;
-  border-radius:var(--radius-sm);font-weight:700;text-decoration:none;font-size:16px;flex:1 1 auto}
-.btn-go{background:var(--ink);color:#fff}
-.btn-remind{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+  border-radius:var(--radius-sm);font-weight:700;text-decoration:none;font-size:16px;flex:1 1 auto;text-align:center}
+.btn-go{background:var(--black);color:#fff}
+.btn-remind{background:#fff;color:var(--blue);border:2px solid var(--blue)}
 .btn:active{transform:translateY(1px)}
 .remind-note{margin:8px 0 0;font-size:14px;color:var(--muted)}
-details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
 summary{cursor:pointer;font-weight:700;padding:6px 0;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
@@ -58,47 +69,49 @@ details[open] summary::before{content:"\2212"}
 .details-body h4{font-size:16px;margin:14px 0 4px}
 .details-body ul,.details-body ol{margin:0;padding-left:22px}
 .details-body li{margin:3px 0}
-.caution{background:#FFF4E5;border-radius:var(--radius-sm);padding:10px 12px;margin:14px 0 0}
+.caution{background:#FFF6D6;border-radius:var(--radius-sm);padding:10px 12px;margin:14px 0 0}
 .alt-cal{font-size:14px;color:var(--muted);margin:14px 0 4px}
 .android-tip,.ios-all{display:none;margin:0 0 12px}
 .is-android .android-tip,.is-ios .ios-all{display:block}
 /* timeline of upcoming windows */
 .timeline{list-style:none;margin:0;padding:0}
-.month{display:grid;grid-template-columns:52px 1fr;gap:12px;position:relative}
-.month::before{content:"";position:absolute;left:25px;top:44px;bottom:0;width:2px;background:var(--line)}
+.month{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;position:relative;padding-bottom:6px}
+.month::before{content:"";position:absolute;left:27px;top:52px;bottom:0;width:2px;background:var(--gold);opacity:.45}
 .month:last-child::before{display:none}
-.month .label{text-align:center;padding-top:14px;line-height:1.1}
-.month .label .m{display:block;font-weight:700;font-size:18px}
-.month .label .y{display:block;font-size:13px;color:var(--muted)}
+.month .label{text-align:center;padding-top:16px;line-height:1.05}
+.month .label .m{display:block;font-family:var(--serif);font-size:22px;color:var(--black)}
+.month .label .y{display:block;font-size:13px;color:var(--gold-ink);font-weight:700}
 .row{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 0 16px;margin:0}
 .month > div > .row:last-child{border-bottom:0}
 .row h3{font-size:18px}
 .row .actions .btn{flex:0 1 auto;min-height:44px;padding:8px 14px;font-size:15px}
-.month{padding-bottom:6px}
-.month .label{padding-top:16px}
 .plain{list-style:none;margin:0;padding:0}
 .plain li{padding:12px 0;border-bottom:1px solid var(--line)}
 .plain li:last-child{border-bottom:0}
-.plain strong{display:block}
+.plain strong{display:block;color:var(--black)}
+#kit-section{background:var(--soft);margin:30px -20px 0;padding:30px 20px 18px;border-radius:var(--radius-lg)}
 .kit{list-style:none;margin:0;padding:0}
 .kit li{border-bottom:1px solid var(--line)}
+.kit li:last-child{border-bottom:0}
 .kit label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;cursor:pointer}
-.kit input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--open);flex:none}
+.kit input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--blue);flex:none}
 .kit input:checked + span{color:var(--muted);text-decoration:line-through}
-.kit-count{font-weight:700;color:var(--open)}
+.kit-count{font-weight:700;color:var(--blue)}
 .rules li{margin:6px 0}
-footer{padding:28px 0 48px;color:var(--muted);font-size:15px}
-footer h2{font-size:17px;color:var(--ink)}
+footer{background:var(--black);color:#9EA4B2;margin-top:40px;padding:30px 0 48px;font-size:15px;border-top:4px solid var(--gold)}
+footer h2{font-size:22px;color:var(--gold)}
+footer a{color:#fff}
 footer ul{padding-left:20px}
-@media (min-width:700px){header.top h1{font-size:38px} .btn{flex:0 0 auto}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (min-width:700px){header.top .mark{font-size:56px} header.top h1{font-size:42px} .btn{flex:0 0 auto} #kit-section{margin-left:0;margin-right:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <h1>Scholarships for a 200L MBBS student at ESUT</h1>
-    <p>Every scheme a 200-level medical student at ESUT can use, what to prepare for each one, and a button that saves a reminder to your calendar.</p>
+    <p class="mark" aria-hidden="true">Nickie's</p>
+    <h1><span class="visually-hidden">Nickie's </span>Scholarship Board</h1>
+    <p>Every scholarship you can use as a 200-level medical student at ESUT, how to prepare for each one, and a button that saves a reminder to your calendar.</p>
     <p class="updated">Last updated 12 December 2026. Checked again every 3 days.</p>
   </div>
 </header>
@@ -412,9 +425,11 @@ footer ul{padding-left:20px}
     </ul>
   </section>
 </main>
-<footer class="wrap">
+<footer>
+  <div class="wrap">
   <h2>Sources</h2>
   <ul><li><a href="https://portal.nelf.gov.ng" target="_blank" rel="noopener">NELFUND portal</a></li><li><a href="https://gazettengr.com/?p=488993" target="_blank" rel="noopener">ESUT NELFUND uptake (Gazette NGR)</a></li><li><a href="https://www.mediangr.com.ng/education/scholarship/undergraduate/agbami-scholarship/18874/" target="_blank" rel="noopener">Agbami 2026 round (Mediang)</a></li><li><a href="https://guardian.ng/?p=2721006" target="_blank" rel="noopener">Enugu ESSELB 2025 round (Guardian)</a></li><li><a href="https://www.seplatenergy.com/news-insights/news/nnpcseplat-jv-national-undergraduate-scholarship/" target="_blank" rel="noopener">NNPC/Seplat JV (Seplat Energy)</a></li><li><a href="https://renaissanceafrica.com/sustainability/education" target="_blank" rel="noopener">NNPC-Renaissance JV (Renaissance)</a></li><li><a href="https://education.gov.ng/federal-scholarships/" target="_blank" rel="noopener">FSB awards (Federal Ministry of Education)</a></li><li><a href="https://www.scholarshiptab.com/scholarships/nnpc-limited-totalenergies-national-merit-scholarship-scheme-nmss-2026-2027" target="_blank" rel="noopener">NNPC/TotalEnergies NMSS 2026/27 (ScholarshipTab)</a></li><li><a href="https://opportunityinside.com/scholarships/bridge-scholarship-program-nigeria-2026.html" target="_blank" rel="noopener">Bridge Scholarship 2026 (Opportunity Inside)</a></li><li><a href="https://myschoolgist.com/news/nwag-2026-scholarship-awards-nigeria/" target="_blank" rel="noopener">NWAG 2026 (MySchoolGist)</a></li></ul>
+  </div>
 </footer>
 <script>
 (function(){
