@@ -147,7 +147,7 @@ const html = `<!doctype html>
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
 :root{
   --black:#000; --ink:#121212; --paper:#FFFFFF; --soft:#F5F6FA; --line:#E2E4EA; --muted:#5A5F6B;
@@ -159,7 +159,7 @@ const html = `<!doctype html>
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);overflow-x:clip;
-  font:17px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  font:17px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--blue);text-underline-offset:3px}
 a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
 .wrap{max-width:660px;margin:0 auto;padding:0 20px}
